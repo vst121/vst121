@@ -125,4 +125,4 @@ Today, I leverage this background to drive innovation in AI Engineering and Agen
 
 ---
 
-⭐ “Designing intelligent architectures where software engineering meets human ingenuity, turning complex ideas into seamless innovation.”
+⭐ “Understand the problem. Design the right solution. Build it faster with AI.”
